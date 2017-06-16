@@ -1,6 +1,6 @@
-Im ZIP-Paket Hangomat findet sich ein Ordner `/css/`.
+Im ZIP-Paket _Hangomat_ findet sich ein Ordner `/css/` mit Datei `hangomat.css`.
 
-Wenn sich die `hangomat.php` in einem Unterordner von Joomlas `/media/`-Ordner befindet, z.B. im Ordner `/media/php-includes_ghsvs/`, dann kopieren Sie dort den `/css/`-Ordner ebenfalls hinein.
+Wenn sich auf Ihrem Server die `hangomat.php` in einem Unterordner von Joomlas `/media/`-Ordner befindet, z.B. im Ordner `/media/php-includes_ghsvs/`, dann kopieren Sie dort den `/css/`-Ordner ebenfalls hinein.
 
 Hangomat wird dann die darin enthaltene CSS-Datei `hangomat.css` laden.
 
@@ -11,3 +11,5 @@ Diesen legen Sie im Verzeichnis `/templates/IHRTEMPLATENAME/html/css/MEDIA-UNTER
 Wenn Sie das Template Protostar verwenden und `hangomat.php` im o.g. Unterordner `/media/php-includes_ghsvs/` liegt, also so:
 
 `/templates/protostar/html/css/php-includes_ghsvs/hangomat.css`
+
+Wenn Sie weder o.g. `/css/`-Ordner mit `hangomat.css` anlegen noch die Override-Datei anlegen, enthält `hangomat.php` einen PHP-Code als Fallback unterhalb der Zeile `function addCSSJS($formAction)`, der dann rudimentäre CSS-Anweisungen wie gehabt automatisch einfügt. Ist aber schwerer zu pflegen.
