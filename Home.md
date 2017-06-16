@@ -1,1 +1,1 @@
-Welcome to the Hangomat4Joomla wiki!
+Anleitungen für Hangomat4Joomla-Fork.
