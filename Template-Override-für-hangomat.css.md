@@ -1,4 +1,4 @@
-Im ZIP-Paket _Hangomat_ findet sich seit Version `2017.06.16` ein Ordner `/css/` mit Datei `hangomat.css`.
+Im ZIP-Paket _Hangomat_ befindet sich seit Version `2017.06.16` ein Ordner `/css/` mit Datei `hangomat.css`.
 
 Wenn sich auf Ihrem Server die `hangomat.php` in einem Unterordner von Joomlas `/media/`-Ordner befindet, z.B. im Ordner `/media/php-includes_ghsvs/`, dann kopieren Sie dort den `/css/`-Ordner ebenfalls hinein.
 
