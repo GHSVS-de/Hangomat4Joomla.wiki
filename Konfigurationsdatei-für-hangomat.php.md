@@ -9,6 +9,10 @@ Diese muss im selben Ordner liegen wie die `hangomat.php`.
 Machen Sie dann in der `hangomat-configuration.php` Ihre Einstellungen, die Sie früher direkt in der `hangomat.php` gemacht haben.
 
 Beachten müssen Sie nur, dass eine Einstellung, die früher z.B. so aussah
-`$createHangomatTables = true;`
+```
+$createHangomatTables = true;
+```
 jetzt so geschrieben wird:
-`$hmconfig['createHangomatTables'] = true;`
+```
+$hmconfig['createHangomatTables'] = true;
+```
