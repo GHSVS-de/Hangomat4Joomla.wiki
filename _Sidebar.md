@@ -1,0 +1,1 @@
+[Template Override für hangomat.css](https://github.com/GHSVS-de/Hangomat4Joomla/wiki/Template-Override-f%C3%BCr-hangomat.css)
