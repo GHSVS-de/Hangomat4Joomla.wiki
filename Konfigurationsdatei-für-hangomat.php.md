@@ -16,3 +16,5 @@ jetzt so geschrieben wird:
 ```
 $hmconfig['createHangomatTables'] = true;
 ```
+
+Das ist aber alles schon entsprechend vorbereitet.
