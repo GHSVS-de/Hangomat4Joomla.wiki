@@ -1,5 +1,5 @@
 ## Konfiguration (in Datei `hangomat-configuration.php`)
-### Parameter `moeglicheBuchstaben`
+### Parameter `moeglicheBuchstaben` (erlaubte Zeichen)
 Seit Version 2017.12.31 kann man nahezu JEDES Zeichen ("Buchstabe"), also auch Umlaute wie `Ö`, `Ä` oder Satzzeichen wie `-` verwenden.
 Verbotene Zeichen sind
 * Leerzeichen (Space): ` `
