@@ -10,4 +10,6 @@ Passen Sie in der Konfigurationsdatei den Parameter `moeglicheBuchstaben` zum Be
 #### ???ERLAUBTE BUCHSTABEN???
 $hmconfig['moeglicheBuchstaben'] = 'AÄBCDEFGHIJKLMNOÖPQRSßTUÜVWXYZ-';
 ```
-Sie können das jederzeit tun, auch, wenn Worte schon vor der Umkonfiguration angelegt wurden; sogar Zeichen aus `moeglicheBuchstaben` nachträglich entfernen. Hangomat hat jetzt entsprechende Prüf-Routinen drinnen, damit auch bereits bestehende Suchworte durchlaufen.
+Die Reihenfolge der Zeichen ist beliebig wählbar und wirkt sich auf die Reihenfolge der angezeigten, klickbaren Buchstabenfelder aus. Nur bei einem bereits laufenden Wort bleibt die alte Reihenfolge erhalten.
+
+Änderungen an `moeglicheBuchstaben` sind jederzeit möglich, auch, wenn Worte schon vor der Umkonfiguration angelegt wurden; sogar Zeichen aus `moeglicheBuchstaben` nachträglich entfernen. Hangomat hat jetzt entsprechende Prüf-Routinen drinnen, damit auch bereits in der DB angelegte Suchworte durchlaufen können.
