@@ -26,10 +26,9 @@ Wenn Sie wollen, können Sie den Block aus der Konfigurationsdatei entfernen:
 $hmconfig['createHangomatTables'] = true;
 ```
 ## Hangomat-Administration
-Es wurden zwei Buttons hinzugefügt, weil's mir bei Testen zu blöd wurde, immer wieder in die DB zu wechseln.
+Es wurden zwei Buttons hinzugefügt, weil's mir beim Testen zu blöd wurde, immer wieder in die DB zu wechseln. "Kein Superluxus, aber beim Testen ggf. hilfreich."
 ### `Lösche deine IP in Datenbank`
-Es wird der eigene Eintrag (also der des angemeldeten Admins) aus der DB-Tabelle hangomat_liste gelöscht. Damit wird eine bestehende Blockade für Buchstaben-Auswahl und Lösungsworteingabe entfernt.
-Kein Superluxus, aber beim Testen ggf. hilfreich.
+Es wird der eigene Eintrag (also der des angemeldeten Admins) aus der DB-Tabelle hangomat_liste gelöscht. Damit wird eine bestehende Blockade für erneute Buchstaben-Auswahl und Lösungsworteingabe entfernt.
 ### `Lösche ALLE IPs in Datenbank`
-Alle gespeicherten Blockaden für Buchstaben-Auswahl und Lösungsworteingabe werden aus der DB-Tabelle hangomat_liste entfernt.
+Alle gespeicherten Blockaden (also aller Benutzer) für erneute Buchstaben-Auswahl und Lösungsworteingabe werden aus der DB-Tabelle hangomat_liste entfernt.
 Normalerweise geschieht das ja nur bei einem Tagwechsel oder, wenn ein neues Wort an den Start geht.
